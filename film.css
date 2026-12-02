@@ -13,3 +13,5 @@
 @media(max-height:470px){.stage-copy h2{font-size:30px}.stage-copy{padding-top:8px}.stage-kicker{margin-bottom:3px}.stage-punch{font-size:11px;margin-top:4px}.film-footer{min-height:34px;padding-block:4px 6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.film-enhanced .film-stage{display:none!important}.film-enhanced .film-steps{margin-top:0!important}.film-enhanced .film-step{height:auto!important;padding:25px 0 17px!important;border-bottom:1px solid #c9ddc5!important;pointer-events:auto!important}.film-enhanced .step-caption,.film-enhanced .step-facts,.film-enhanced .step-bottom,.film-enhanced .step-art{position:static!important;width:100%!important;height:auto!important;padding:revert!important;margin:revert!important;clip:auto!important;clip-path:none!important;white-space:normal!important;overflow:visible!important;pointer-events:auto!important}.mc-art *,.film-art *,*{animation:none!important;transition:none!important}}
 .film-static .mc-art *,.film-static .film-art *{animation:none!important}
+
+.film-enhanced .film-step:last-child{height:calc(var(--frame) * 1.36)}
