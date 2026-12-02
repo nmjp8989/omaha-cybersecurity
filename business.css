@@ -31,3 +31,45 @@
 .organic-landscape{--hill-low:#d6e6ce;--hill-mid:#e5efdc;--halo:#f8f9e9;--contours:#b7cfad}.film-screen.is-night .organic-landscape{--hill-low:#35544b;--hill-mid:#3b5950;--halo:#294b45;--contours:#5b786c}#landscape-art .hill-low{fill:var(--hill-low,#d6e6ce)}#landscape-art .hill-mid{fill:var(--hill-mid,#e5efdc)}#landscape-art .halo{fill:var(--halo,#f8f9e9)}#landscape-art .contours{stroke:var(--contours,#b7cfad)}#sprig-art .sprig-stem{stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;opacity:.88}#sprig-art .leaf-fill{fill:currentColor;opacity:.82;stroke:#f2f7e9;stroke-width:.65}#sprig-art .leaf-vein{stroke:#e4eedc;stroke-width:.65;fill:none;opacity:.9}
 
 @media(max-width:820px){.nav-links a[href='#about']{display:none}}
+
+/* Ten-chapter funnel: quiet navigation, contextual calls to action, original botanical styling. */
+.film-enhanced .film-step#risk{height:calc(var(--frame) * 3.25)}
+.film-enhanced .film-step#proactive{height:calc(var(--frame) * .95)}
+.film-stage .film-footer,.film-stage.has-source .film-footer{height:auto;min-height:53px;position:relative;padding:6px clamp(12px,3vw,42px) 9px;background:#f6f9f0;border-top:1px solid #ccdfc6}
+.funnel-rail{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:13px;min-height:37px}
+.film-stage .film-footer .film-actions{display:flex;justify-content:flex-start;min-width:0;padding:0}
+.film-stage .film-footer .film-actions .linkbtn{font-size:11px;text-align:left;white-space:normal;line-height:1.2}
+.chapter-dots{display:flex;align-items:center;justify-content:center;gap:1px}
+.chapter-dot{border:0;background:transparent;display:grid;place-items:center;width:24px;min-height:30px;padding:0;border-radius:7px}
+.chapter-dot span{display:grid;place-items:center;width:7px;height:7px;border-radius:100%;background:#afc6a9;transition:width .2s,background .2s;color:#365f43}
+.chapter-dot[aria-current=step] span{width:17px;border-radius:8px;background:#4b8257}
+.chapter-dot:hover{background:#e8f1e1}
+.chapter-dot.price-dot span{width:17px;height:17px;background:#dcebd5;font-size:10px;font-weight:800;border:1px solid #b8d1af}
+.funnel-action{display:flex;justify-content:flex-end;min-width:0}
+.scene-cta{background:#e3efdc;color:#315c3c;border:1px solid #b8d0af;border-radius:20px;font-size:12px;line-height:1.2;font-weight:740;text-decoration:none;padding:9px 13px;min-height:35px;display:inline-flex;align-items:center;justify-content:center;text-align:center;transition:background .2s}
+.scene-cta:hover{background:#d0e4c7}
+.static-scene-cta{display:flex;justify-content:center;margin-top:12px}
+.film-enhanced .static-scene-cta,.film-enhanced .static-conversion{display:none!important}
+.is-night .film-footer{background:#253d3e;border-top-color:#42605a}
+.is-night .scene-cta{background:#3b5750;color:#e7f2e3;border-color:#638270}
+.is-night .scene-cta:hover{background:#4c6c60}
+.is-night .chapter-dot span{background:#718c7c}
+.is-night .chapter-dot[aria-current=step] span{background:#d0e7c8}
+.is-night .chapter-dot:hover{background:#39574e}
+.is-night .chapter-dot.price-dot span{background:#afc9ad;color:#294635}
+.is-night .film-footer .linkbtn{color:#d8e9d6}
+#after-hours .scene-cta{background:#36544b;color:#ecf5e6;border-color:#67836e}
+.finding-marker{filter:drop-shadow(0 1px 2px #3e503322)}
+.funnel-arrow{transition:opacity .15s ease}
+@media(max-width:700px){
+.film-stage .film-footer,.film-stage.has-source .film-footer{padding:4px 10px 7px;min-height:65px}
+.funnel-rail{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:2px 8px}
+.chapter-dots{grid-column:1/-1;grid-row:1;gap:0}.chapter-dot{width:25px;min-height:24px}
+.film-stage .film-footer .film-actions{grid-row:2;grid-column:1}
+.funnel-action{grid-row:2;grid-column:2;justify-content:flex-end}
+.scene-cta{font-size:11px;min-height:30px;padding:6px 10px}
+.film-stage .film-footer .film-actions .linkbtn{font-size:10px;line-height:1.15;padding:0}
+.film-enhanced .film-step#risk{height:calc(var(--frame) * 3.4)}
+}
+@media(max-width:350px){.chapter-dot{width:23px}.scene-cta{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.film-enhanced .film-step#risk,.film-enhanced .film-step#proactive{height:auto!important}.scene-cta,.chapter-dot span,.funnel-arrow{transition:none!important}}
