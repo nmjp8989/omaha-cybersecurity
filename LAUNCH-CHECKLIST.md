@@ -20,3 +20,5 @@
 - Scene-level conversion links, chapter navigation, and reduced-motion equivalents. Scene events (once per scene per page) and chapter jumps are anonymous adapter events, not externally collected analytics until a provider is configured.
 - Configure a real public mailbox, verified Formspree endpoint and analytics provider before commercial launch. Review privacy terms and test end-to-end lead delivery. Do not enable analytics without its actual provider configuration.
 - F-01 is an illustrative narrative marker, not a customer finding. Earlier file versions remain in Git history.
+
+Legacy entrypoints and stylesheets have been removed from main; original SVG art modules remain active, and prior versions are recoverable in Git history.
